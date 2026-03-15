@@ -9,32 +9,32 @@ const teamMembers = [
   {
     name: "Dr. Sita Rai",
     title: "Obstetrician And Gynecologist, Fertility Specialist",
-    image: "/team/team1.png",
+    image: "/team/dr-sita-rai.png",
   },
   {
     name: "Laxmi Prasad Rai",
     title: "Director",
-    image: "/team/team2.png",
+    image: "/team/laxmi-prasad-rai.png",
   },
   {
     name: "Dr. Santosh Khatri",
     title: "Coordinator",
-    image: "/team/team3.png",
+    image: "/team/dr-santosh-khatri.png",
   },
   {
     name: "Susma Rai",
     title: "Nurse",
-    image: "/team/team4.png",
+    image: "/team/susma-rai.png",
   },
    {
     name: "Sabita Rai",
     title: "Lab Technician",
-    image: "/team/sabita.png",
+    image: "/team/sabita-rai.png",
   },
    {
     name: "Dr. Nikesh Bista",
     title: "Radiologist",
-    image: "/team/Nikesh.png",
+    image: "/team/dr-nikesh-bista.png",
   },
 ];
 
