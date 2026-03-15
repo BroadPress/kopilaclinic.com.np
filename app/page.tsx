@@ -440,7 +440,7 @@ export default function Page() { // Changed to Page for convention
               <FaPhoneAlt className="w-6 h-6 md:w-7 md:h-7 text-white transform transition-transform duration-300 group-hover:rotate-[130deg]" />
             </a>
             <a
-              href="https://wa.me/9779709055065"
+              href="https://d.sriyog.com/kopilaclinic"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 md:w-14 md:h-14 bg-secondary rounded-full flex items-center justify-center transition-transform duration-200 hover:scale-110 animate-bounce"

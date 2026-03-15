@@ -129,7 +129,7 @@ const Team = () => {
           {/* Floating contact buttons */}
                   <div className="fixed bottom-8 right-8 z-50 flex flex-col space-y-4 animate-bounce">
                     <a
-                      href="https://wa.me/9779709055065"
+                      href="https://d.sriyog.com/kopilaclinic"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-14 h-14 bg-secondary rounded-full flex items-center justify-center shadow-lg transition-transform duration-200 hover:scale-110"
